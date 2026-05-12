@@ -1,0 +1,94 @@
+<resources>
+    <string name="app_name">30 Days of Cyber</string>
+
+    <!-- Títulos y Descripciones -->
+    <string name="tip_title_1">Usa contraseñas seguras</string>
+    <string name="tip_desc_1">Evita usar fechas de nacimiento o nombres comunes. Usa un gestor de contraseñas.</string>
+
+    <string name="tip_title_2">Actualiza tu sistema</string>
+    <string name="tip_desc_2">En Arch Linux, usa sudo pacman -Syu regularmente para parchar vulnerabilidades.</string>
+
+    <string name="tip_title_3">Autenticación de 2 pasos</string>
+    <string name="tip_desc_3">Activa 2FA en todas tus cuentas para añadir una capa extra de protección.</string>
+
+    <string name="tip_title_4">Comando Whois</string>
+    <string name="tip_desc_4">Usa whois para obtener información sobre el registro de un dominio en la red.</string>
+
+    <string name="tip_title_5">Escaneo con Nmap</string>
+    <string name="tip_desc_5">Aprende a identificar puertos abiertos en tu red local de forma ética.</string>
+
+    <string name="tip_title_6">Cifrado de discos</string>
+    <string name="tip_desc_6">Utiliza LUKS para cifrar tus particiones de Linux y proteger tus datos físicos.</string>
+
+    <string name="tip_title_7">Permisos de archivos</string>
+    <string name="tip_desc_7">Domina chmod y chown para controlar quién accede a tu información.</string>
+
+    <string name="tip_title_8">Uso de SSH Keys</string>
+    <string name="tip_desc_8">Desactiva el login por contraseña en SSH y usa llaves RSA para mayor seguridad.</string>
+
+    <string name="tip_title_9">Backups constantes</string>
+    <string name="tip_desc_9">Usa herramientas como Rsync o Timeshift para no perder tu configuración de Arch.</string>
+
+    <string name="tip_title_10">Firewall UFW</string>
+    <string name="tip_desc_10">Configura Uncomplicated Firewall para bloquear tráfico entrante no deseado.</string>
+
+    <string name="tip_title_11">Analiza procesos con htop</string>
+    <string name="tip_desc_11">Monitorea el consumo de recursos y detecta procesos sospechosos en tiempo real.</string>
+
+    <string name="tip_title_12">Navegación con Tor</string>
+    <string name="tip_desc_12">Aprende cómo funciona el enrutamiento cebolla para proteger tu anonimato.</string>
+
+    <string name="tip_title_13">Hashing de archivos</string>
+    <string name="tip_desc_13">Usa sha256sum para verificar que los archivos descargados no fueron alterados.</string>
+
+    <string name="tip_title_14">Gestión de logs</string>
+    <string name="tip_desc_14">Revisa journalctl para entender qué sucede en el núcleo de tu sistema.</string>
+
+    <string name="tip_title_15">VPN de confianza</string>
+    <string name="tip_desc_15">Utiliza una VPN para cifrar tu tráfico cuando te conectes a redes Wi-Fi públicas.</string>
+
+    <string name="tip_title_16">Docker para aislamiento</string>
+    <string name="tip_desc_16">Ejecuta aplicaciones en contenedores para mantener tu sistema principal limpio.</string>
+
+    <string name="tip_title_17">Comando Dig</string>
+    <string name="tip_desc_17">Realiza consultas DNS avanzadas para diagnosticar problemas de red.</string>
+
+    <string name="tip_title_18">Seguridad en el Router</string>
+    <string name="tip_desc_18">Cambia la contraseña por defecto de tu router y desactiva el protocolo WPS.</string>
+
+    <string name="tip_title_19">Alias en la Terminal</string>
+    <string name="tip_desc_19">Crea alias en tu .bashrc o .zshrc para automatizar tareas repetitivas.</string>
+
+    <string name="tip_title_20">Herramienta Netstat</string>
+    <string name="tip_desc_20">Monitorea las conexiones activas de red y los puertos en escucha.</string>
+
+    <string name="tip_title_21">Limpieza de metadatos</string>
+    <string name="tip_desc_21">Usa herramientas para borrar información oculta en tus fotos antes de subirlas.</string>
+
+    <string name="tip_title_22">Variables de entorno</string>
+    <string name="tip_desc_22">Aprende a manejar el PATH y variables globales de forma segura.</string>
+
+    <string name="tip_title_23">Sniffing con Wireshark</string>
+    <string name="tip_desc_23">Analiza paquetes de red para entender cómo viaja la información (solo en redes propias).</string>
+
+    <string name="tip_title_24">Filtrado de correos</string>
+    <string name="tip_desc_24">Aprende a identificar correos de Phishing analizando las cabeceras.</string>
+
+    <string name="tip_title_25">Cierre de sesiones</string>
+    <string name="tip_desc_25">Siempre cierra sesión en dispositivos compartidos y usa el bloqueo automático.</string>
+
+    <string name="tip_title_26">Comando Traceroute</string>
+    <string name="tip_desc_26">Sigue la ruta que toman tus datos por los servidores del mundo.</string>
+
+    <string name="tip_title_27">Modo Incógnito vs VPN</string>
+    <string name="tip_desc_27">Entiende que el modo incógnito no oculta tu IP, solo tu historial local.</string>
+
+    <string name="tip_title_28">Auditoría con Lynis</string>
+    <string name="tip_desc_28">Ejecuta pruebas de seguridad automáticas en tu sistema Linux.</string>
+
+    <string name="tip_title_29">Gestión de grupos</string>
+    <string name="tip_desc_29">No uses la cuenta root para todo; usa sudo y asigna grupos correctamente.</string>
+
+    <string name="tip_title_30">Cultura de Ciberseguridad</string>
+    <string name="tip_desc_30">El eslabón más débil es el humano. Mantente siempre informado y alerta.</string>
+</resources>
